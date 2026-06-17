@@ -25,6 +25,9 @@ export class InventoryCheckItem {
   @Column({ nullable: true })
   reason?: string;
 
+  @Column({ type: 'boolean', default: false })
+  profitLossRecorded!: boolean;
+
   @ManyToOne(() => InventoryCheck, (check) => check.items, { onDelete: 'CASCADE' })
   @JoinColumn({ name: 'inventoryCheckId' })
   inventoryCheck!: InventoryCheck;

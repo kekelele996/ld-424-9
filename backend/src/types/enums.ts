@@ -52,4 +52,7 @@ export enum InventoryCheckStatus {
   InProgress = 'InProgress',
   Completed = 'Completed',
   Discrepancy = 'Discrepancy',
+  PendingApproval = 'PendingApproval',
+  Approved = 'Approved',
+  Rejected = 'Rejected',
 }

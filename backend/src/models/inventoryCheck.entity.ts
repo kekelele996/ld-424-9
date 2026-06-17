@@ -19,6 +19,15 @@ export class InventoryCheck {
   @Column()
   scopeDescription!: string;
 
+  @Column({ nullable: true })
+  approverId?: string;
+
+  @Column({ type: 'timestamptz', nullable: true })
+  approvalDate?: Date;
+
+  @Column({ nullable: true })
+  approvalRemark?: string;
+
   @OneToMany(() => InventoryCheckItem, (item) => item.inventoryCheck, { cascade: true })
   items!: InventoryCheckItem[];
 }
